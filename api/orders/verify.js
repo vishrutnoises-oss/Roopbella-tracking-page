@@ -11,8 +11,8 @@ const CLIENT_SECRET = process.env.SHOPIFY_CLIENT_SECRET?.trim();
 const API_VERSION = process.env.SHOPIFY_API_VERSION || "2026-10";
 
 const ALLOWED_ORIGINS = [
-  "https://roopbella.com/",
-  "https://roopbella.com/",
+  "https://roopbella.com",
+  "https://www.roopbella.com",
   "http://localhost:3000",
   "http://localhost:5173"
 ];
